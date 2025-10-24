@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عن الدليل</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/logo.png" alt="شعار دليل الفعاليات" width="30">
+      </a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">الفعاليات</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">عن الدليل</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container mt-4">
+    <section class="about-section py-5">
+      <h2 class="text-center mb-4">عن دليل الفعاليات</h2>
+      <p class="text-center">دليل الفعاليات المدينة هو منصة تهدف إلى توفير معلومات دقيقة ومحدثة عن الأحداث الثقافية والترفيهية في المنطقة. نهدف إلى ربط الجمهور بالفعاليات المحلية من خلال واجهة سهلة الاستخدام.</p>
+
+      <h3 class="mt-5">معايير النشر</h3>
+      <ul class="list-unstyled">
+        <li>1. يجب أن تكون الفعالية موجهة للجمهور العام أو لمجموعة محددة بإشعار مسبق.</li>
+        <li>2. يرجى تقديم تفاصيل كاملة تشمل التاريخ والموقع والتكلفة (إن وجدت).</li>
+        <li>3. يجب أن تكون المحتوى خاليًا من أي لغة مسيئة أو غير لائقة.</li>
+        <li>4. يتم مراجعة كل إعلان قبل النشر لضمان الامتثال لمعايير الجودة.</li>
+        <li>5. يُفضل تقديم صور عالية الجودة لتعزيز جاذبية الفعالية.</li>
+      </ul>
+
+      <h3 class="mt-5 text-center mb-1">فريق العمل</h3>
+      <div class="row text-center g-4">
+        <div class="col-md-4">
+          <img src="img/userpfp.png" alt="صورة محمد حمزه" class="rounded-circle mb-2" style="width: 150px; height: 150px;">
+          <h5>محمد حمزه الزرعي </h5>
+          <p class="text-muted">إعداد قاعدة البيانات بإستخدام java script وضمان تجربة مستخدم سلسة</p>
+        </div>
+        <div class="col-md-4">
+          <img src="img/userpfp.png" alt="صورة عبد الرحمن خربوطلي" class="rounded-circle mb-2" style="width: 150px; height: 150px;">
+          <h5>عبد الرحمن خربوطلي</h5>
+          <p class="text-muted">جمع البيانات والصور وإدارة المحتوى كاملا</p>
+        </div>
+        <div class="col-md-4">
+          <img src="img/userpfp.png" alt="صورة همام إبراهيم" class="rounded-circle mb-2" style="width: 150px; height: 150px;">
+          <h5>همام إبراهيم</h5>
+          <p class="text-muted">تصميم واجهة المستخدم وتطوير الصفحات بإستخدام css bootstrap</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-3 mt-4">
+    <p>© 2025 دليل فعاليات المدينة | <a href="mailto:SVuCityEventsGuide@gmail.com">svucityeventsguide@gmail.com</a></p>
+    <div class="social-links">
+      تابعنا:
+      <a href="https://facebook.com/example" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i>facebook</a>
+      <a href="https://instagram.com/example" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i>Instagram</a>
+    </div>
+  </footer>
+
+  <button id="scrollToTop" title="العودة إلى الأعلى">⬆️</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Scroll to Top button logic
+    const scrollToTopBtn = document.getElementById('scrollToTop');
+    window.addEventListener('scroll', () => {
+      scrollToTopBtn.classList.toggle('show', window.scrollY > 300);
+    });
+    scrollToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

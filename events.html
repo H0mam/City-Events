@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفعاليات</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/logo.png" alt="شعار دليل الفعاليات" width="30">
+        
+      </a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">الفعاليات</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+    <main class="container mt-4 events-page">
+        <section>
+            <h2 class="text-center mb-4">جميع الفعاليات</h2>
+
+            <div class="filter-tools mb-4">
+                <div class="row g-3">
+                    <div class="col-md-3">
+                        <input type="text" id="searchInput" placeholder="ابحث عن فعالية..." class="form-control">
+                    </div>
+                    <div class="col-md-3">
+                        <select id="categoryFilter" class="form-select">
+                            <option value="">جميع التصنيفات</option>
+                            <option value="ثقافة">ثقافة</option>
+                            <option value="رياضة">رياضة</option>
+                            <option value="تقنية">تقنية</option>
+                            <option value="ترفيه">ترفيه</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <input type="date" id="dateFilter" class="form-control" placeholder="اختر التاريخ">
+                    </div>
+                    <div class="col-md-3">
+                        <input type="text" id="locationFilter" placeholder="ابحث حسب الموقع..." class="form-control">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4" id="eventsContainer">
+                <div class="col-md-4" data-category="ثقافة" data-date="28-10-2025" data-location="دمشق">
+                    <div class="card mb-4">
+                        <img src="img/event1.jpg" alt="محاضرة توعوية عن التنمر" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">محاضرة توعوية عن التنمر</h5>
+                            <p class="card-text">تاريخ: 28-10-2025 | مكان: قاعة الجامعة الافتراضية السورية - دمشق | تصنيف: ثقافة</p>
+                            <a href="event.html?id=1" class="btn btn-primary">التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-category="رياضة" data-date="22-11-2025" data-location="دمشق">
+                    <div class="card mb-4">
+                        <img src="img/event2.jpg" alt="بطولة الدراجات الصيفية" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">بطولة الدراجات السنوية</h5>
+                            <p class="card-text">تاريخ: 22-11-2025 | مكان: ملعب العباسيين - دمشق | تصنيف: رياضة</p>
+                            <a href="event.html?id=2" class="btn btn-primary">التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-category="تقنية" data-date="25-11-2025" data-location="دمشق">
+                    <div class="card mb-4">
+                        <img src="img/prog.jpg" alt="المسابقة البرمجية" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">المسابقة البرمجية</h5>
+                            <p class="card-text">تاريخ: 25-11-2025 | مكان: مركز الجامعة الافتراضية السورية - دمشق | تصنيف: تقنية</p>
+                            <a href="event.html?id=3" class="btn btn-primary">التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-category="ترفيه" data-date="30-11-2025" data-location="دمشق">
+                    <div class="card mb-4">
+                        <img src="img/fest.jpg" alt="مهرجان الربيع" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">مهرجان الربيع</h5>
+                            <p class="card-text">تاريخ: 30-11-2025 | مكان: حديقة تشرين - دمشق | تصنيف: ترفيه</p>
+                            <a href="event.html?id=4" class="btn btn-primary">التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-category="تقنية" data-date="25-11-2025" data-location="دمشق">
+                    <div class="card mb-4">
+                        <img src="img/phot.jpg" alt="ورشة التصوير الفوتوغرافي" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">ورشة التصوير الفوتوغرافي</h5>
+                            <p class="card-text">تاريخ: 25-11-2025 | مكان: المكتبة الوطنية | تصنيف: تقنية</p>
+                            <a href="event.html?id=5" class="btn btn-primary">التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-category="تقنية" data-date="01-12-2025" data-location="دمشق">
+                    <div class="card mb-4">
+                        <img src="img/rbt1.jpg" alt="مسابقة الروبوتات الطلابية" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">مسابقة الروبوتات الطلابية</h5>
+                            <p class="card-text">تاريخ: 1-12-2025 | مكان: معرض دمشق الدولي - دمشق | تصنيف: تقنية</p>
+                            <a href="event.html?id=6" class="btn btn-primary">التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-category="ثقافة" data-date="08-12-2025" data-location="دمشق">
+                    <div class="card mb-4">
+                        <img src="img/gall.jpg" alt="معرض فني جديد" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">معرض الفنون السنوي</h5>
+                            <p class="card-text">تاريخ: 8-12-2025 | مكان: صالة اوبرا بالاس - دمشق | تصنيف: ثقافة</p>
+                            <a href="event.html?id=7" class="btn btn-primary">التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-category="رياضة" data-date="15-12-2025" data-location="دمشق">
+                    <div class="card mb-4">
+                        <img src="img/ftb1.jpg" alt="بطولة كرة القدم الشبابية" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">بطولة كرة القدم الشبابية</h5>
+                            <p class="card-text">تاريخ: 15-12-2025 | مكان: ملعب تشرين - دمشق | تصنيف: رياضة</p>
+                            <a href="event.html?id=8" class="btn btn-primary">التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="noEventsMessage" class="text-center mt-4" style="display: none;">لا توجد فعاليات متاحة</div>
+        </section>
+    </main>
+
+      <footer class="text-center py-3 mt-4">
+        <p>© 2025 دليل فعاليات المدينة | <a href="mailto:SVuCityEventsGuide@gmail.com">svucityeventsguide@gmail.com</a></p>
+        <div class="social-links">
+            تابعنا:
+            <a href="https://facebook.com/example" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i>facebook</a>
+            <a href="https://instagram.com/example" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i>Instagram</a>
+        </div>
+    </footer>
+
+    <button id="scrollToTop" title="العودة إلى الأعلى">⬆️</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Scroll to top button logic
+      const scrollToTopBtn = document.getElementById('scrollToTop');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+          scrollToTopBtn.classList.add('show');
+        } else {
+          scrollToTopBtn.classList.remove('show');
+        }
+      });
+      scrollToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Enhanced filtering system
+      document.addEventListener('DOMContentLoaded', () => {
+        const searchInput = document.getElementById('searchInput');
+        const categoryFilter = document.getElementById('categoryFilter');
+        const dateFilter = document.getElementById('dateFilter');
+        const locationFilter = document.getElementById('locationFilter');
+        const eventCards = document.querySelectorAll('#eventsContainer > div');
+        const noEventsMessage = document.getElementById('noEventsMessage');
+
+        function filterEvents() {
+          const searchTerm = searchInput.value.toLowerCase().trim();
+          const selectedCategory = categoryFilter.value;
+          const selectedDate = dateFilter.value;
+          const selectedLocation = locationFilter.value.toLowerCase().trim();
+          let hasVisibleEvents = false;
+
+          eventCards.forEach(card => {
+            const cardCategory = card.getAttribute('data-category');
+            const cardDate = card.getAttribute('data-date');
+            const cardLocation = card.getAttribute('data-location').toLowerCase();
+            const cardTitle = card.querySelector('.card-title').textContent.toLowerCase();
+            const cardText = card.querySelector('.card-text').textContent.toLowerCase();
+
+            // Convert date from YYYY-MM-DD to DD-MM-YYYY
+            let formattedDate = '';
+            if (selectedDate) {
+              const [year, month, day] = selectedDate.split('-');
+              formattedDate = `${day}-${month}-${year}`;
+            }
+
+            // Check for matches
+            const matchesSearch = !searchTerm || cardTitle.includes(searchTerm);
+            const matchesCategory = !selectedCategory || cardCategory === selectedCategory;
+            const matchesDate = !selectedDate || cardDate === formattedDate;
+            const matchesLocation = !selectedLocation || cardLocation.includes(selectedLocation);
+
+            if (matchesSearch && matchesCategory && matchesDate && matchesLocation) {
+              card.style.display = '';
+              hasVisibleEvents = true;
+            } else {
+              card.style.display = 'none';
+            }
+          });
+
+          // Show or hide the "No events available" message
+          if (hasVisibleEvents) {
+            noEventsMessage.style.display = 'none';
+          } else {
+            noEventsMessage.style.display = 'block';
+          }
+        }
+
+        // Add event listeners for filters
+        searchInput.addEventListener('input', filterEvents);
+        categoryFilter.addEventListener('change', filterEvents);
+        dateFilter.addEventListener('change', filterEvents);
+        locationFilter.addEventListener('input', filterEvents);
+      });
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
